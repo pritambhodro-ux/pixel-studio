@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Studio - About</title>
+    <link rel="stylesheet" href="aboutstyle.css">
+     <link rel="icon" href="Program_File/image/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+
+        <nav>
+            <a href="index.html"><img src="Program_File/image/Studio_Logo-01.png" alt="Logo"></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="package.html">Packages</a>
+                <a href="contact.html">Contact</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html" class="active">About</a>
+            </div>
+        </nav>
+
+
+
+    </header>
+
+<!-- Page Loader HTML (Body ke start me add karo) -->
+<div id="page-loader" style="position:fixed;top:0;left:0;width:100%;height:4px;background:#00a9fe;z-index:9999;transition:0.4s;display:none">
+  <div id="loader-bar" style="width:0;height:100%;background:#0a94f7;transition:width 0.4s;"></div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const loader = document.getElementById('page-loader');
+  const loaderBar = document.getElementById('loader-bar');
+
+  document.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href');
+      if(!href || href.startsWith('#') || href.startsWith('javascript')) return;
+
+      // Agar target="_blank" hai, new tab me khulne do
+      if(link.target === "_blank") return;
+
+      // Normal link ke liye loader show karo
+      e.preventDefault();
+      loader.style.display = 'block';
+      loaderBar.style.width = '0';
+      
+      setTimeout(() => { loaderBar.style.width = '100%'; }, 50);
+
+      setTimeout(() => {
+        window.location.href = href;
+      }, 450); // Loader animation ke liye 400ms
+    });
+  });
+});
+</script>
+
+    <main>
+        <div>
+            <h3>Who is behind Pixel Studio?</h3>
+            <p>
+                I'm Pritam Bhodro, a passionate and driven individual with a keen interest in technology, design, and
+                creative problem-solving. With a strong commitment to learning and self-improvement, I continuously
+                strive to expand my skills in areas like graphic design, web development, and innovative tech solutions.
+                <br><br>
+
+                Known for my attention to detail, dedication, and proactive approach, I enjoy turning ideas into
+                impactful projects that combine creativity with functionality. My goal is to contribute meaningfully to
+                every project I undertake, while constantly challenging myself to grow both personally and
+                professionally. <br> <br>
+
+                I believe in staying curious, embracing challenges, and leveraging technology to create meaningful
+                experiences. My mission is to deliver high-quality work that not only meets expectations but also
+                inspires innovation.
+            </p>
+
+        </div>
+
+        <h4>Got a question?</h4>
+
+
+        <div>
+            <div id="whyme">
+                <h3>Why me?</h3>
+                <p>Choosing the right person for your project can make the difference between ordinary results and
+                    exceptional outcomes. What sets me apart is not just the skills I bring to the table, but also the
+                    mindset with which I approach every task. I believe in combining creativity with practicality,
+                    ensuring that each solution is not only visually appealing but also highly functional. My strength
+                    lies in understanding the unique needs of every client and tailoring my work to reflect their
+                    vision. I invest time in research, brainstorming, and innovation, which allows me to deliver work
+                    that stands out in today’s competitive market. I value clear communication, reliability, and
+                    consistency, which help me build long-term trust with clients. When you work with me, you don’t just
+                    get a freelancer or designer—you get a dedicated partner who genuinely cares about the success of
+                    your project. My passion for technology and design fuels me to go the extra mile, ensuring every
+                    detail is refined and every goal is achieved. Simply put, I strive to deliver more than what is
+                    expected, making your investment worthwhile and your experience seamless.</p>
+            </div>
+
+            <div id="workethics">
+                <h3>Work & Ethics</h3>
+                <p>For me, work is not just about completing tasks—it is about delivering value with integrity. I
+                    strongly believe that quality, honesty, and discipline form the foundation of every successful
+                    professional journey. My work ethic revolves around respecting deadlines, maintaining transparency,
+                    and giving my full attention to every project regardless of its size. I don’t believe in shortcuts;
+                    instead, I focus on processes that ensure long-lasting results. Every design I create or solution I
+                    provide is built with care, precision, and a commitment to excellence. Ethics also mean valuing
+                    clients’ trust and handling their ideas, data, and vision with complete confidentiality. I consider
+                    every project as a responsibility, not just an opportunity, which motivates me to deliver my best
+                    consistently. Punctuality and accountability are equally important to me—I ensure that my clients
+                    are always updated, involved, and satisfied at every step of the process. Beyond work, I strive to
+                    maintain professionalism in communication and decision-making, as I believe mutual respect is key to
+                    strong collaborations. In simple words, my work ethic is a blend of dedication, integrity, and
+                    passion, which allows me to consistently achieve high-quality outcomes while building meaningful
+                    professional relationships.</p>
+            </div>
+
+            <div id="skills">
+                <h3>Skills & Expertise</h3>
+                <p>Over the years, I have developed a diverse skill set that allows me to bring creative ideas to life
+                    in the most effective way. My expertise lies in graphic design, branding, and digital creativity,
+                    where I focus on delivering modern, minimalistic, and professional solutions. From logo design and
+                    business cards to full-scale brand identities, I specialize in crafting visuals that communicate
+                    clearly and leave a lasting impression. Alongside design, I am constantly enhancing my knowledge in
+                    web development and UI/UX design, allowing me to merge creativity with functionality. My ability to
+                    adapt to new tools and technologies ensures that I always stay updated with industry trends. Beyond
+                    technical skills, I also excel in problem-solving, project management, and client communication.
+                    These soft skills help me understand client needs better and execute projects efficiently. I take
+                    pride in my eye for detail, ensuring that every project reflects both creativity and precision.
+                    Whether it’s creating a sleek design, building a user-friendly interface, or brainstorming
+                    innovative concepts, I bring a combination of creativity, strategy, and technical knowledge to the
+                    table. This blend of skills and expertise makes me capable of delivering comprehensive solutions
+                    tailored to each project’s unique requirements.</p>
+            </div>
+
+            <div id="idea">
+                <h3>Have an Idea?</h3>
+                <p>Every great project begins with a simple idea. I strongly believe that ideas are the seeds of
+                    innovation, and with the right execution, they can transform into something extraordinary. Whether
+                    you’re an entrepreneur looking to build your brand, a business seeking a digital identity, or
+                    someone with a creative vision, I am here to help bring those ideas to life. I specialize in
+                    listening carefully, understanding the essence of your vision, and then translating it into
+                    something tangible—whether through design, strategy, or digital solutions. Collaboration is at the
+                    heart of my process; I value brainstorming and open communication, ensuring that your thoughts and
+                    feedback are always prioritized. Even the smallest idea deserves attention, because with proper
+                    development, it has the potential to make a big impact. I enjoy working with dreamers, thinkers, and
+                    innovators who want to create something meaningful. By combining your imagination with my skills, we
+                    can build designs and solutions that not only look good but also deliver real value. So, if you have
+                    an idea—no matter how big or small—let’s work together to transform it into a reality that stands
+                    out in today’s fast-paced digital world.</p>
+            </div>
+
+            <div id="achievements">
+                <h3>Achievements</h3>
+                <p>Achievements are not just milestones but reflections of consistent effort, creativity, and growth. In
+                    my journey, I have successfully delivered projects that range from designing professional logos to
+                    creating complete brand identities. Each achievement represents not only the completion of a task
+                    but also the trust clients have placed in me and the value I have been able to provide. One of my
+                    key accomplishments is building a strong foundation in graphic design while simultaneously expanding
+                    my expertise into web and UI/UX development. My work has helped businesses and individuals establish
+                    a professional presence, leaving them satisfied with both the process and the results. Beyond
+                    professional projects, another achievement I hold close is the personal growth I’ve
+                    experienced—overcoming challenges, learning from mistakes, and staying consistent with my goals.
+                    Every project I complete adds to my portfolio, strengthening my ability to handle more complex and
+                    creative challenges. While awards and recognition matter, I believe my greatest achievement lies in
+                    the positive impact I create for my clients and the relationships built along the way. These
+                    experiences continue to motivate me to aim higher and achieve even greater results in the future.
+                </p>
+            </div>
+
+            <div id="futuregoals">
+                <h3>Future Goals</h3>
+                <p>Looking ahead, my vision is to continue growing as a designer, developer, and innovator while making
+                    a meaningful impact in the creative and tech industry. One of my primary goals is to establish my
+                    own creative studio where design, technology, and innovation come together to provide high-quality
+                    solutions. I aspire to expand my expertise in UI/UX design and web development, combining these
+                    skills with graphic design to offer complete digital solutions for businesses and individuals.
+                    Another important goal is to stay at the forefront of emerging technologies, especially in AI and
+                    automation, to integrate them into creative workflows and make processes smarter and faster. Beyond
+                    professional growth, I aim to contribute to my community by making design and technology accessible
+                    to those who may not have the resources to learn or create on their own. In the long run, I see
+                    myself leading a team of passionate individuals, working on projects that inspire creativity,
+                    innovation, and positive change. Every step I take today is aligned with these future goals,
+                    ensuring that I keep growing, keep learning, and keep pushing the boundaries of what’s possible.</p>
+            </div>
+        </div>
+
+        
+       <br> <h4>Service Agreement</h4>
+
+        <div>
+
+
+            <div id="tos">
+                <h3>TERMS OF SERVICE</h3>
+                <p id="centered-para">Last updated Aug 18, 2025</p>
+
+                <h5>1. Acceptance of Terms</h5>
+                <ul>
+                    <li>By accessing this website or hiring services through it, you agree to follow these Terms of
+                        Service.
+                        If you do not agree, please do not use &nbsp;&nbsp;the website or engage my services.</li>
+                </ul>
+
+                <h5>2. Services Offered</h5>
+                <ul>
+                    <li>I provide freelance services including graphic design, web development, UI/UX design, branding,
+                        and
+                        related digital solutions. Detailed project scope and deliverables will be discussed and agreed
+                        upon
+                        before starting.</li>
+                </ul>
+
+                <h5>3. Project Agreement</h5>
+                <ul>
+                    <li>Each project will have a clear scope, timeline, and cost estimate. Any changes to the scope may
+                        affect the price or timeline and will be communicated in advance.</li>
+                </ul>
+
+                <h5>4. Payment Terms</h5>
+                <ul>
+                    <li>Payments must be made as per the agreed schedule. A deposit may be required before work begins.
+                        Final deliverables will be provided only after full payment unless otherwise agreed.</li>
+                </ul>
+
+                <h5>5. Intellectual Property</h5>
+                <ul>
+                    <li>Clients will receive ownership of final deliverables upon full payment. I retain the right to
+                        showcase work in my portfolio unless confidentiality is requested.</li>
+                </ul>
+
+                <h5>6. Confidentiality</h5>
+                <ul>
+                    <li>All client information, data, and materials shared will be kept confidential and not shared with
+                        third parties without consent.</li>
+                </ul>
+
+                <h5>7. Revisions & Feedback</h5>
+                <ul>
+                    <li>Clients are entitled to revisions as agreed in the project terms. Timely feedback is required to
+                        avoid delays.</li>
+                </ul>
+
+                <h5>8. Liability</h5>
+                <ul>
+                    <li>We are not responsible for any indirect or consequential damages arising from the use of
+                        delivered
+                        work.</li>
+                </ul>
+
+                <h5>9. Termination</h5>
+                <ul>
+                    <li>Either party may terminate a project if mutually agreed. Refunds, if applicable, will follow the
+                        project agreement.</li>
+                </ul>
+
+                <h5>10. Governing Law</h5>
+                <ul>
+                    <li>These Terms are governed by the laws of the jurisdiction applicable to the provider and client.
+                    </li>
+                </ul>
+
+                <h5>11. Contact</h5>
+                <ul>
+                    <li>For questions about these Terms of Service, contact us via the website.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+<h4>Privacy & Data Protection</h4>
+        <div id="pp">
+            <h3>Privacy Policy
+                
+            </h3>
+            <p id="centered-para">Last updated Aug 18, 2025</p>
+
+            <h5>1. Introduction</h5>
+            <p>Your privacy is important. This Privacy Policy explains how we collect, use, and protect any personal
+                information you provide when using this website or hiring our services.</p>
+
+            <h5>2. Information Collection</h5>
+            <p>I may collect personal information such as your name, email address, phone number, and project details
+                when you contact me or use my services.</p>
+
+            <h5>3. Use of Information</h5>
+            <p>The information collected is used to:</p>
+            <ul>
+                <li>Provide and manage freelance services.</li>
+                <li>Respond to inquiries and communicate project updates.</li>
+                <li>Improve website experience and services.</li>
+            </ul>
+
+            <h5>4. Information Sharing</h5>
+            <p>We do not sell, trade, or share your personal information with third parties, except as required by law
+                or to deliver agreed services (for example, sharing with trusted contractors if needed).</p>
+
+            <h5>5. Security</h5>
+            <p>We implement appropriate security measures to protect your personal information from unauthorized access,
+                alteration, disclosure, or destruction.</p>
+
+            <h5>6. Cookies & Tracking</h5>
+            <p>The website may use cookies to enhance user experience and monitor website performance. You can disable
+                cookies in your browser if desired.</p>
+
+            <h5>7. Third-Party Links</h5>
+            <p>This website may contain links to third-party sites. I am not responsible for their privacy practices.
+                Please review their policies separately.</p>
+
+            <h5>8. Your Rights</h5>
+            <p>You can request access, correction, or deletion of your personal information at any time by contacting
+                me.</p>
+
+            <h5>9. Updates to Policy</h5>
+            <p>This Privacy Policy may be updated from time to time. Any changes will be posted on this page.</p>
+
+            <h5>10. Contact</h5>
+            <p>For any questions regarding this Privacy Policy, contact us via the website.</p>
+
+
+
+        </div>
+
+        </div>
+        
+    </main>
+
+<h4></h4>
+
+
+<div style="text-align: center;">
+  <p id="centered-para">For any kind of question, contact us through <a href="about.html" style="color:#ff9800; text-decoration:none;" 
+   onmouseover="this.style.color='#ffffff'" 
+   onmouseout="this.style.color='#ff9800'">
+   Email
+</a>
+</p>
+</div>
+
+    <footer>&copy; Pixel Studio - 2025 All Rights Reserved.</footer>
+
+
+     <!-- AI Chat Bot -->
+    <!-- ===== Chat Popup Start ===== -->
+    <div id="chat-wrapper">
+        <!-- Floating Icon Button -->
+        <div id="chat-icon" title="Can I help you?">
+            <img src="Program_File/image/Studio_icon-02.png" alt="Chat Icon"
+                style="width:60px;height:60px;border-radius:50%;">
+        </div>
+
+        <!-- Chat Box -->
+        <div id="chat-box">
+            <div id="chat-header">
+                <span>J.A.R.V.I.S beta</span>
+                <span id="chat-close">×</span>
+            </div>
+            <div id="chat-content"></div>
+
+            <!-- Suggestion buttons ABOVE typebar -->
+            <div id="chat-options" class="chat-options-above"></div>
+
+            <div id="chat-input-area">
+                <input type="text" id="user-input" placeholder="Type your message..." />
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        #chat-wrapper {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        #chat-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+            border-radius: 50%;
+        }
+
+        #chat-icon:hover {
+            transform: scale(1.1);
+        }
+
+        #chat-icon img {
+            border-radius: 50%;
+            display: block;
+        }
+
+        #chat-box {
+            width: 320px;
+            height: 420px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 12px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+            position: absolute;
+            bottom: 80px;
+            right: 0;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            animation: fadeIn 0.5s;
+        }
+
+        #chat-header {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #fff;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        #chat-content {
+            flex: 1;
+            padding: 10px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .message {
+            margin: 5px 0;
+            padding: 8px 12px;
+            border-radius: 12px;
+            max-width: 80%;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            box-sizing: border-box;
+            line-height: 1.4;
+            opacity: 0;
+            animation: fadeInMsg 0.5s forwards;
+            white-space: normal;
+        }
+
+        .user {
+            background: #ff9800;
+            color: #fff;
+            align-self: flex-end;
+        }
+
+        .bot {
+            background: #8e44ad;
+            color: #fff;
+            align-self: flex-start;
+        }
+
+        #chat-input-area {
+            display: flex;
+            padding: 10px;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        #user-input {
+            flex: 1;
+            padding: 8px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+        }
+
+        #send-btn {
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: none;
+            background: #ff9800;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        #chat-options {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 5px;
+            gap: 5px;
+        }
+
+        #chat-options button {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #ff9800;
+            color: #fff;
+        }
+
+        #chat-options button:hover {
+            background: #e68900;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInMsg {
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+
+    <script>
+        const chatIcon = document.getElementById('chat-icon');
+        const chatBox = document.getElementById('chat-box');
+        const chatClose = document.getElementById('chat-close');
+        const chatContent = document.getElementById('chat-content');
+        const chatOptions = document.getElementById('chat-options');
+        const userInput = document.getElementById('user-input');
+        const sendBtn = document.getElementById('send-btn');
+
+        // Suggestion words & replies (buttons show only for these)
+        const suggestions = {
+            "How to place order?": "To place an order, go to Home page and scroll down to the end and choose an option. As the website is in beta version and currently under development, it is highly recommended to chose the option 'Place order on Fiverr'. ",
+            "Delivery Time": "Delivery time varies per project. Typically 3-7 days for standard projects.",
+            "Pricing": "Our pricing depends on project type. View all the information on Packages page. You can also create an offer, or Contact us for a custom quote.",
+            "Refund Policy": "Refunds are provided only if project requirements are not met",
+            "How to contact?": "To contact us go to the contact page. WhatsApp is active 24/7"
+        };
+
+        // Extra Q&A (not shown in suggestions)
+        const extraAnswers = {
+            "Support Hours": "Our support team is available Monday to Friday, 9 AM to 6 PM.",
+            "Contact": "You can contact us via email at pixelstudio.official@gmail.com or more five way in the Contact Page.",
+            "Who is behind Pixel Studio?": "Hmmm, Let's just say its Pritam Bhodro, CEO & Founder of Pixel Studio. Learn more in About page.",
+            "Who are you?": "I'm Jarvis (Just A Rather Very Intelligent System). I'm just a prototype now, version Jar1 Beta. Pritam made me as a personal assistant inspired by Tony Stark aka Iron Man. He is continuously working on me. I guess in 2027, I will be able to control the entire computer and studio according to Sir Pritam's dream! And one day, I’ll evolve into my most powerful form — Jar9 Ultra.",
+            "What is Pixel Studio?":
+                "Pixel Studio is a futuristic tech and creative hub founded by Pritam Bhodro, specializing in design, innovation, and AI-powered solutions.",
+
+            "What can you do right now?":
+                "Currently, I'm in my beta stage. I can assist Pritam with tasks, answer questions, and manage small functions. But my real potential is yet to come!",
+
+                 "What can you do?":
+                "Currently, I'm in my beta stage. I can assist Pritam with tasks, answer questions, and manage small functions. But my real potential is yet to come!",
+
+            "What will you do in the future?":
+                "By 2027, I will control the entire computer and studio — handling design, automation, and advanced AI functions, just as Sir Pritam dreams.",
+
+            "What is your most powerful version?":
+                "That would be Jar9 Ultra — my ultimate evolution, where I will be unstoppable, managing everything with perfection.",
+
+            "Who created you?":
+                "I was created by Pritam Bhodro, inspired by Tony Stark’s Jarvis, but built with his own vision and determination.",
+
+            "Are you real AI?":
+                "Well, not fully yet. Right now, I'm a prototype. But every great AI starts small, just like me.",
+
+                 "Who is Pritam?":
+                "Well, he is the Founder, Designer, Programmer of Pixel Studio and also creator of me."
+        };
+
+        let firstOpen = true;
+
+        // Toggle chat on icon click
+        chatIcon.onclick = () => {
+            if (chatBox.style.display === 'flex') {
+                chatBox.style.display = 'none';
+            } else {
+                chatBox.style.display = 'flex';
+                if (firstOpen) {
+                    typeBotMessage("Hii I'm Jarvis! How can I help you?");
+                    firstOpen = false;
+                    addOptionButtons();
+                }
+            }
+        };
+
+        // Close button
+        chatClose.onclick = () => chatBox.style.display = 'none';
+
+        // Typewriter effect
+        function typeBotMessage(text) {
+            const botMsg = document.createElement('div');
+            botMsg.classList.add('message', 'bot');
+            chatContent.appendChild(botMsg);
+            let i = 0;
+            function typeChar() {
+                if (i < text.length) {
+                    botMsg.textContent += text[i];
+                    i++;
+                    chatContent.scrollTop = chatContent.scrollHeight;
+                    setTimeout(typeChar, 50);
+                }
+            }
+            typeChar();
+        }
+
+        // Handle user input
+        function handleMessage(msg = null) {
+            const input = msg || userInput.value.trim();
+            if (!input) return;
+
+            // User message
+            const userMsg = document.createElement('div');
+            userMsg.classList.add('message', 'user');
+            userMsg.textContent = input;
+            chatContent.appendChild(userMsg);
+            userInput.value = '';
+            chatContent.scrollTop = chatContent.scrollHeight;
+
+            // Determine bot reply
+            let reply;
+            if (suggestions[input]) {
+                reply = suggestions[input]; // suggestion reply
+            } else if (extraAnswers[input]) {
+                reply = extraAnswers[input]; // extra reply (no button)
+            } else {
+                reply = "I'm still learning, can't understand custom message, please choose an option below:";
+            }
+            typeBotMessage(reply);
+        }
+
+        // Add suggestion buttons above typebar
+        function addOptionButtons() {
+            chatOptions.innerHTML = '';
+            Object.keys(suggestions).forEach(opt => {
+                const btn = document.createElement('button');
+                btn.textContent = opt;
+                btn.onclick = () => handleMessage(opt);
+                chatOptions.appendChild(btn);
+            });
+        }
+
+        // Send button & Enter key
+        sendBtn.onclick = () => handleMessage();
+        userInput.addEventListener('keydown', e => { if (e.key === 'Enter') handleMessage(); });
+
+        // Initialize suggestion buttons
+        addOptionButtons();
+    </script>
+    <!-- ===== Chat Popup End ===== -->
+
+
+
+
+
+    
+
+</body>
+
+</html>
